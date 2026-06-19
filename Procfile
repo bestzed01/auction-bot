@@ -1,0 +1,1 @@
+worker: python telegram_auction_bot/bot.py
